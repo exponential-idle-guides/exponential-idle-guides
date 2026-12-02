@@ -420,7 +420,7 @@ last_row: false;
 
 | INVIS | Approximate $\tau$ |
 | ----- | ------------------ |
-| [style="border-right:$table-border-thin;";]T2    | $e240-e300\ \tau$  |
-| [style="border-right:$table-border-thin;";]T1    | $e205-e215\ \tau$  |
-| [style="border-right:$table-border-thin;";]T3    | $e150\ \tau$       |
-| [style="border-right:$table-border-thin;";]T4    | $e150\ \tau$       |
+| T1    | $e240-e300\ \tau$  |
+| T2    | $e205-e215\ \tau$  |
+| T3    | $e150\ \tau$       |
+| T4    | $e150\ \tau$       |
