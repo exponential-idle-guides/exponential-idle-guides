@@ -86,7 +86,7 @@ This part includes information about what theory does the strategy is applicable
 
 ### <dark-green>Variant</dark-green>
 
-This is an optional component (i.e., not all strategies include this as part of the name). This is presented in strategies in which <u>multiple strategies are combined into one single hybrid strategy and used simultaneously in any part of a publication</u>. A famous example of Variant strategy is MF<dark-green>Variant</dark-green><yellow>dxdxdx</yellow> in MF. The activeness of a <dark-green>Variant</dark-green> strategy depends on the activeness of the multiple strategies combined. For MF<dark-green>Variant</dark-green><yellow>dxdxdx</yellow>, it is an active strategy as MF<yellow>d</yellow>, MF<yellow>d2</yellow> and MF<yellow>d3</yellow> are all active strategies.
+This is an optional component (i.e., not all strategies include this as part of the name). This is presented in strategies in which <u>multiple strategies are combined into one single hybrid strategy and used simultaneously in any part of a publication</u>. A famous example of <dark-green>Variant</dark-green> strategy is MF<dark-green>Variant</dark-green><yellow>dxdxdx</yellow> in MF. The activeness of a <dark-green>Variant</dark-green> strategy depends on the activeness of the multiple strategies combined. For MF<dark-green>Variant</dark-green><yellow>dxdxdx</yellow>, it is an active strategy as MF<yellow>d</yellow>, MF<yellow>d2</yellow> and MF<yellow>d3</yellow> are all active strategies.
 
 ### <green>Special Name</green>
 
@@ -130,21 +130,24 @@ This is an optional component. <orange>SingleMS</orange> strategy was previously
 
 ### <red>Stop</red> <blue>Variables</blue>
 
-This is an optional component. The appearance of <red>Stop</red> <blue>Variables</blue> elements usually is to allow one to know <u>which variable(s) are discontinued to be bought after a particular time of a publication</u>. Famous examples of strategies that have such elements are T4<blue>C3</blue><yellow>d</yellow><red>Stop</red><blue>C12</blue> (Previously known as T4<blue>C3</blue><green>d</green><blue>C12</blue><green>rcv</green>), T6<blue>C125</blue><red>Stop</red><blue>C12</blue> (Previously known as T6<green>SNAX</green>) and WSP<red>Stop</red><blue>C1</blue>. The activeness of a <red>Stop</red> <blue>Variables</blue> strategy depends on the activeness of other components of the strategy.
+This is an optional component. The appearance of <red>Stop</red> <blue>Variables</blue> elements usually is to allow one to know <u>which variable(s) are discontinued to be bought after a particular time of a publication</u>. Famous examples of strategies that have such elements are T4<blue>C3</blue><yellow>d</yellow><red>Stop</red><blue>C12</blue> (Previously known as T4<blue>C3</blue><green>d</green><blue>C12</blue><green>rcv</green>), T6<blue>C125</blue><red>Stop</red><blue>C12</blue> (Previously known as T6<green>SNAX</green>) and WSP<red>Stop</red><blue>C1</blue>. The activeness of a <red>Stop</red> <blue>Variables</blue> strategy is usually semi-idle in isolation; the strategy can be more active if other components are considered. 
 
 ### <green>Rcv</green>
 
 This is an optional component. <green>Rcv</green> stands for <green><u>**R**</u></green>e<green><u>**c**</u></green>o<green><u>**v**</u></green>ery. The appearance of <green>Rcv</green> in a strategy usually indicates <u>a transition of stage and buying criteria before and after the previous publication mark</u> of a theory. A <green>Rcv</green> strategy can be subclassified into the following two categories.
 
-- <green>RcvA</green> stands for <green><u>**A**</u></green>ctive <green><u>**R**</u></green>e<green><u>**c**</u></green>o<green><u>**v**</u></green>ery, in which <u>an active strategy is involved before recovery and an idle strategy is involved after recovery</u>. Examples of <green>RcvA</green> strategy include T3<red>No</red><blue>C11C13C21</blue><red>Stop</red><blue>B1C3X</blue><green>RcvA</green> (Previously named T3<green>SNAXd</green><blue>C12</blue>) and T5<green>RcvA</green> (Previously named T5<green>Idle</green> and T5<green>Idle2</green>).
+- <green>RcvA</green> stands for <green><u>**A**</u></green>ctive <green><u>**R**</u></green>e<green><u>**c**</u></green>o<green><u>**v**</u></green>ery, in which <u>an active strategy is involved before recovery and an idle strategy is involved after recovery</u>. Examples of <green>RcvA</green> strategy include T3<red>No</red><blue>C11C13C21</blue><red>Stop</red><blue>B1C3X</blue><green>RcvA</green> (Previously named T3<green>SNAXd</green><blue>C12</blue>), T5<green>RcvA</green> and T5<green>RcvA2</green> (Previously named T5<green>Idle</green> and T5<green>Idle2</green> respectively).
 
 - <green>RcvI</green> stands for <green><u>**I**</u></green>dle <green><u>**R**</u></green>e<green><u>**c**</u></green>o<green><u>**v**</u></green>ery, in which <u>an idle strategy is involved before recovery and an active strategy is involved after recovery</u>. Examples of <green>RcvI</green> strategy include T6<blue>C5</blue><yellow>Mod</yellow><green>RcvI</green> (Previously named T6<blue>C5</blue><green>dIdleRecovery</green>) and WSP<yellow>Mod</yellow><green>RcvI</green> (Previously named WSP<green>PostRecovery</green><red>Stop</red><blue>C1</blue>).
 
 The activeness of a <green>Rcv</green> strategy depends on the activeness of other components of the strategy.
 
+### <green>PT</green>
+This is an optional component. <green>PT</green> stands for <green><u>**P**</u></green>ublication <green><u>**T**</u></green>able. A <green>PT</green> strategy is described as altering publication points of each publication such that a shorter time is used to achieve a certain $\tau$. Examples of PT strategy include WSP<green>PT</green>, CSR2<green>PT</green> and BaP<green>PT</green> (Previously included in BaP<green>AI</green>). The activeness of a <green>PT</green> strategy is usually semi-idle in isolation; the strategy can be more active if other components are considered. Do note that <green>PT</green> strategy often results in lower rates in individual publication.
+
 ### <light-blue>Coast</light-blue>
 
-Whenever the strategies include the word <light-blue>Coast</light-blue>, it indicates the end point of variable purchases in a publication. It generally appears in all strategies possibly, with the substring after the name of the strategies being the last variable purchase level in the publication. After such conditions are fulfilled, one should not buy any variables and wait until the $\rho$ or $\tau$ reaches the indicated location provided by [the sim](https://exponential-developers.github.io/sim-3.0/).
+This is an optional component. Whenever the strategies include the word <light-blue>Coast</light-blue>, it indicates the end point of variable purchases in a publication. It generally appears in all strategies possibly, with the substring after the name of the strategies being the last variable purchase level in the publication. After such conditions are fulfilled, one should not buy any variables and wait until the $\rho$ or $\tau$ reaches the indicated location provided by [the sim](https://exponential-developers.github.io/sim-3.0/).
 
 For example, if a result of "T6<red>No</red><blue>C34</blue><yellow>Mod</yellow><light-blue>Coast q1: 425 r1: 36</light-blue>" strat and max rho "5e204" are provided by the sim. One should be expected to complete the publication with
 
@@ -396,11 +399,11 @@ Class: strat_split;
 
 #### Active-Idle Strategy Pairs
 
-Caption: T4<blue>C3</blue><yellow>d</yellow>, T4<blue>C3</blue>;
+Caption: T4<blue>C3</blue><yellow>Mod</yellow>, T4<blue>C3</blue>;
 Class: strat_split;
 Header rows: 2;
 
-| INVIS | T4<blue>C3</blue> | | T4<blue>C3</blue><yellow>d</yellow> |
+| INVIS | T4<blue>C3</blue> | | T4<blue>C3</blue><yellow>Mod</yellow> |
 | ----- | ----------------- | --------------- | -------------- |
 | ROWSPAN | ROWSPAN | Before Recovery | After Recovery |
 | $c_3$ | | | CHECK |
@@ -459,7 +462,7 @@ To remind users about the effect of $c_2$ brings to T5, <green>ManageQ</green> w
 
 #### Strategies Summary
 
-Caption: T5<green>ManageQ</blue><yellow>Mod</yellow>, T5<green>RcvA</green>, T5;
+Caption: T5<green>ManageQ</blue><yellow>Mod</yellow>, T5<green>RcvA</green>, T5<green>RcvA2</green>, T5;
 Class: strat_split;
 
 | INVIS | T5 | T5<green>RcvA</green>, T5<green>RcvA2</green> | T5<green>ManageQ</blue><yellow>Mod</yellow> |
@@ -487,6 +490,8 @@ Class: strat_split;
 | | |  [FOOT;]$q_{\text{max}} = c_2 \times c_3$ before $e125 \rho$, and $q_{\text{max}} = c_2 \times c_3^{1.05}$ after $e125 \rho$ |
 
 ###### For more information on the human implementation of the strategies, see [pre-T9](/guides/theories-5-8/#active) or [post-T9](/guides/endgame/#t5-routing) explanations.
+
+T5<green>PT</green> — Altering publication points by following a publication table to account changes for $c_3$ cycle.
 
 ### Theory 6: Integral Calculus
 
@@ -594,18 +599,29 @@ Class: strat_split;
 
 #### Active-Idle Strategy Pairs
 
-Caption: T7<red>No</red><blue>C12</blue><yellow>d</yellow>, T7<red>No</red><blue>C12</blue>, T7<red>No</red><blue>C12</blue><yellow>d</yellow><green>X</green>;
+Caption: T7<red>No</red><blue>C12</blue><yellow>d</yellow>, T7<red>No</red><blue>C12</blue>;
 Class: strat_split;
 
-| INVIS | T7<red>No</red><blue>C12</blue> | T7<red>No</red><blue>C12</blue><yellow>d</yellow> | T7<red>No</red><blue>C12</blue><yellow>d</yellow><green>X</green> |
-| ----- | - | - | - |
-| $q_1$ | CHECK | | Buy if $q_1$ cost $<\frac{1}{4} c_6$ cost |
-| $c_1$ | | REDX | Buy if $c_1$ cost $\times (10+$ lvl % $10) <c_2$ cost |
-| $c_2$ | | REDX | Buy if $c_2$ cost $<\frac{1}{X} c_6$ cost |
-| $c_3$ | CHECK | | Buy if $c_3$ cost $<\frac{1}{10} c_6$ cost |
-| $c_4$ | CHECK | | Buy if $c_4$ cost $<\frac{1}{10} c_6$ cost |
-| $c_5$ | CHECK | | Buy if $c_5$ cost $<\frac{1}{4} c_6$ cost |
-| $c_6$ | | | CHECK |
+| INVIS | T7<red>No</red><blue>C12</blue> | T7<red>No</red><blue>C12</blue><yellow>d</yellow> | 
+| ----- | ------------------------------- | ------------------------------------------------- |
+| $q_1$ | CHECK | Buy if $q_1$ cost $<\frac{1}{4} c_6$ cost |
+| $c_1$ | REDX | Buy if $c_1$ cost $\times (10+$ lvl % $10) <c_2$ cost |
+| $c_2$ | REDX | Buy if $c_2$ cost $\times c_2$ ratio\* $< c_6$ cost |
+| $c_3$ | CHECK | Buy if $c_3$ cost $<\frac{1}{10} c_6$ cost |
+| $c_4$ | CHECK | Buy if $c_4$ cost $<\frac{1}{10} c_6$ cost |
+| $c_5$ | CHECK | Buy if $c_5$ cost $<\frac{1}{4} c_6$ cost |
+| $c_6$ | | CHECK |
+
+Class: strat_split;
+Caption: $c_2$ ratio\*;
+
+| Publication $\rho$ | $c_2$ ratio\* |
+| ------------------ | ------------- |
+| e100 - e175 | 100 |
+| e175 - e250 | 10 |
+| e250 - e275 | 20 |
+| e250 - e300 | 50 |
+| More than e300 | REDX |
 
 Caption: T7<blue>C3</blue><yellow>d</yellow>, T7<blue>C3</blue>;
 Class: strat_split;
@@ -708,7 +724,7 @@ Class: strat_split;
 | $c_2$ | | | CHECK |
 | $c_3$ | REDX | CHECK | REDX |
 | $c_4$ | | | CHECK |
-| $c_5$ | [class="dashed_b";]Buy if $c_5$ cost $< \frac{1}{4}$ min$\left(c_2,c_4\right)$<br>(T8<red>No</red><blue>C3</blue><yellow>d2</yellow>) | CHECK | CHECK |
+| $c_5$ | [class="dashed_b";]Buy if $c_5$ cost $< \frac{1}{4}$ min$\left(c_2,c_4\right)$<br>(T8<red>No</red><blue>C3</blue><yellow>d2</yellow>) | CHECK | REDX |
 | ROWSPAN | CHECK<br>(T8<red>No</red><blue>C3</blue>, T8<red>No</red><blue>C3</blue><yellow>d</yellow>) | ROWSPAN | ROWSPAN |
 
 #### Semi-Idle Strategies
@@ -757,6 +773,7 @@ Class: strat_split;
 | e450 - e700    | ROWSPAN | REDX    |
 | More than e700 | REDX    | ROWSPAN |
 
+WSP<green>PT</green> — Altering publication points by following a publication table to reduce overall completion time of the theory to e600 $\tau$
 WSP<yellow>Mod</yellow><green>RcvI</green> — WSP<red>Stop</red><blue>C1</blue> before recovery, WSP<yellow>Mod</yellow> after recovery
 WSP — Autobuy all
 
@@ -886,17 +903,17 @@ EF  — Autobuy all
 Caption: CSR2<yellow>Mod</yellow>, CSR2<yellow>d</yellow>;
 Class: strat_split;
 
-| INVIS | CSR2<yellow>Mod</yellow> | CSR2<yellow>d</yellow> |
-| ----- | ------------------------ | ---------------------- |
-| $q_1$ | Buy if $q_1$ cost $\times (7+$ lvl % $10) <$ min$\left(q_2,n,c_2\right)$ cost | Buy if $q_1$ cost $<\frac{1}{10}\times$ min$\left(q_2,n,c_2\right)$ cost |
-| $q_2$ | | CHECK<br>(3<sup>rd</sup> Priority) |
-| $c_1$ | Buy if $c_1$ cost $\times (15+$ lvl % $10) <$ min$\left(q_2,n,c_2\right)$ cost | Buy if $c_1$ cost $<\frac{1}{10}\times$ min$\left(q_2,n,c_2\right)$ cost |
-| $n$   | | CHECK<br>(2<sup>nd</sup> Priority) |
-| $c_2$ | | CHECK<br>(1<sup>st</sup> Priority) |
+| INVIS | CSR2<yellow>Mod</yellow> | CSR2<yellow>d</yellow> | CSR2 |
+| ----- | ------------------------ | ---------------------- | ---- |
+| $q_1$ | Buy if $q_1$ cost $\times (7+$ lvl % $10) <$ min$\left(q_2,n,c_2\right)$ cost | Buy if $q_1$ cost $<\frac{1}{10}\times$ min$\left(q_2,n,c_2\right)$ cost | CHECK |
+| $q_2$ | | | CHECK<br>(3<sup>rd</sup> Priority) |
+| $c_1$ | Buy if $c_1$ cost $\times (15+$ lvl % $10) <$ min$\left(q_2,n,c_2\right)$ cost | Buy if $c_1$ cost $<\frac{1}{10}\times$ min$\left(q_2,n,c_2\right)$ cost | CHECK |
+| $n$   | | | CHECK<br>(2<sup>nd</sup> Priority) |
+| $c_2$ | | | CHECK<br>(1<sup>st</sup> Priority) |
 
 For CSR2<yellow>Mod</yellow>, sim v3.0 will present the result as CSR2<yellow>Mod</yellow> <light-blue>x.xx</light-blue>. The <light-blue>x.xx</light-blue> part was the starting point of coast. It mimics the function of [<light-blue>Coast</light-blue> strategy](#coast-strategy) and will not be repeated here.
 
-CSR2 — Autobuy all
+CSR2<green>PT</green> — Altering publication points by following a publication table to reduce overall completion time of the theory to e600 $\tau$
 
 #### Milestone Swap (<orange>MS</orange>)
 
@@ -984,6 +1001,8 @@ There are a total of 8 strategies made up for FI at the current moment. To simpl
     </tr>
   </tbody>
 </table>
+
+Addition of <green>PT</green> may be seen in some strategies, the explanation of <green>PT</green> will be explained in Introduction and hence will not be repeated here.
 
 #### Mod Chase (<yellow>Mod</yellow>)
 
@@ -1183,6 +1202,8 @@ Class: strat_split;
 | $c_1$ | Buy if $c_1$ cost $\times ($lvl % $64)$ $< 2 \times$ min$\left(c_2:c_{10}, n\right)$ cost\* | CHECK |
 | $c_2$:$c_{10}$, $n$ | | CHECK |
 | | [FOOT;]\*If total cost to $c_1$ lvl 1 mod 64 $< 2 \times$ min$\left(c_2:c_{10}, n\right)$ cost, ✔️ $c_1$ (<light-red>Burst</light-red>) |
+
+BaP<green>PT</green> — Altering publication points by following a publication table to reduce overall completion time of the theory to e600 $\tau$
 
 #### Milestone Swap (<orange>MS</orange>)
 
